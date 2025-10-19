@@ -1,0 +1,29 @@
+{
+  "name": "solr-poc-api",
+  "version": "1.0.0",
+  "description": "Solr POC API for profile filtering",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "debug": "DEBUG=true node server.js",
+    "debug-dev": "DEBUG=true nodemon server.js",
+    "debug-solr": "node debug-solr.js",
+    "debug-api": "node debug-api.js",
+    "debug-complete": "node debug-complete.js",
+    "test-all": "npm run debug-solr && npm run debug-api && npm run debug-complete",
+    "setup-cores": "node setup_five_cores.js",
+    "extract-mongodb": "node extract_from_mongodb.js",
+    "create-cores": "node create_solr_cores.js",
+    "import-cores": "node import_to_cores.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mongodb": "^6.20.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
